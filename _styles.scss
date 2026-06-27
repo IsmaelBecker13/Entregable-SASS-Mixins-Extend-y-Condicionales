@@ -1,0 +1,21 @@
+// styles.scss
+@use 'variables';
+@use 'mixins';
+@use 'components';
+
+.btn-primary {
+  @include mixins.button('primary');
+}
+
+.btn-secondary {
+  @include mixins.button('secondary');
+}
+
+.btn-default {
+  @include mixins.button('default');
+}
+
+.container {
+  @include mixins.flex-center;
+  height: 100vh;
+}

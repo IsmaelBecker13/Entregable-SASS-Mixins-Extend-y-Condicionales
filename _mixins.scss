@@ -1,0 +1,26 @@
+// _mixins.scss
+@use 'variables' as v;
+
+@mixin button($type) {
+  padding: v.$padding-btn;
+  border-radius: v.$radius;
+  border: none;
+  cursor: pointer;
+
+  @if $type == 'primary' {
+    background-color: v.$color-primary;
+    color: white;
+  } @else if $type == 'secondary' {
+    background-color: v.$color-secondary;
+    color: black;
+  } @else {
+    background-color: transparent;
+    color: v.$color-dark;
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
